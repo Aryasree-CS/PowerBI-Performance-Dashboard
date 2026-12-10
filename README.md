@@ -24,8 +24,7 @@ Tools Used
 
 Dashboard Preview
 
-"Power BI Performance Dashboard" (Dashboard_Screenshot.png)
-
+![Power BI Performance Dashboard](Dashboard_Screenshot.png)
 Project File
 
 The ".pbix" file is included in this repository. Download it and open it using Microsoft Power BI Desktop to explore the interactive dashboard.
